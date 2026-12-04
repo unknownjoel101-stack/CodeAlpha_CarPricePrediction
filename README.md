@@ -113,7 +113,7 @@ Arguments: `car_name year present_price_lakhs kms_driven fuel seller_type transm
 Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Joblib
 
 ## 👤 Author
-**<Your Name>** — CodeAlpha Data Science Intern
+**<Joel Gaikwad>** — CodeAlpha Data Science Intern
 [LinkedIn](https://linkedin.com/in/<your-profile>) · [GitHub](https://github.com/unknownjoel101-stack)
 
 #CodeAlpha #DataScience #MachineLearning #CarPricePrediction
